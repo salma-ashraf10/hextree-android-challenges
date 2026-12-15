@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">HextreeFirstAppt</string>
+    <string name="initialText">Hello, Click the button</string>
+    <string name="Button">Click Me!</string>
+    <string name="changeText">Clicked: </string>
+    <string name="Reset">Reset </string>
+    <string name="actionReset">Reseted Successfully</string>
+</resources>
