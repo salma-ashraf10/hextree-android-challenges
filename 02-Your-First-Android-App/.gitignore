@@ -1,0 +1,80 @@
+# Gradle
+.gradle/
+**/build/
+gradle-app.setting
+!gradle-wrapper.jar
+
+
+# Local configuration
+local.properties
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets.properties
+secret.properties
+*.secret
+*.pem
+*.p12
+*.key
+*.crt
+
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Build outputs
+*.aab
+*.ap_
+*.dex
+
+# Signing files and credentials
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+
+# Logs and debugging
+*.log
+logs/
+log/
+hs_err_pid*
+replay_pid*
+
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+tmp/
+temp/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+
+# Firebase / Google credentials
+google-services.json
+
+# Other sensitive files
+
+credentials.json
+service-account*.json
+*credentials*
+*password*
+*token*
+*secret*
